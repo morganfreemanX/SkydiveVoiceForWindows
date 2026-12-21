@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+ xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+ xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+ IgnorableNamespaces="uap rescap">
+ <Identity Name="SkydiveVoice.Desktop" Version="0.2.1.0" ProcessorArchitecture="x64" Publisher="CN=SkydiveVoice"/>
+ <Properties>
+  <DisplayName>SkydiveVoice</DisplayName>
+  <PublisherDisplayName>SkydiveVoice</PublisherDisplayName>
+  <Logo>assets\logo50.png</Logo>
+ </Properties>
+ <Dependencies>
+  <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.19045.0"/>
+ </Dependencies>
+ <Resources><Resource Language="zh-CN"/></Resources>
+ <Applications>
+  <Application Id="SkydiveVoice" Executable="SkydiveVoice.exe" EntryPoint="Windows.FullTrustApplication">
+   <uap:VisualElements DisplayName="SkydiveVoice" Description="Skydive 中文语音朗读助手" BackgroundColor="transparent"
+     Square44x44Logo="assets\logo44.png" Square150x150Logo="assets\logo150.png"/>
+  </Application>
+ </Applications>
+ <Capabilities><rescap:Capability Name="runFullTrust"/></Capabilities>
+</Package>
+
